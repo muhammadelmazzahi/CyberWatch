@@ -1,0 +1,16 @@
+
+import joblib
+import pandas as pd
+
+model = joblib.load("models/model.pkl")
+
+sample = pd.DataFrame([{
+    "Attack_Type": 1,
+    "Target_Industry": 2,
+    "Affected_Systems": 450,
+    "Damage_Estimate": 1200000
+}])
+
+prediction = model.predict(sample)
+
+print("Predicted Severity:", prediction[0])

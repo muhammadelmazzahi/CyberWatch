@@ -1,0 +1,29 @@
+
+# CyberWatch ML Backend
+
+## Files Included
+- model.pkl
+- train_model.py
+- predict.py
+- app.py
+- requirements.txt
+- dataset/cyber_attacks_dataset.csv
+
+## Run Backend
+```bash
+pip install -r requirements.txt
+python app.py
+```
+
+## API Endpoint
+POST /predict
+
+Example JSON:
+```json
+{
+  "Attack_Type": 1,
+  "Target_Industry": 2,
+  "Affected_Systems": 450,
+  "Damage_Estimate": 1200000
+}
+```
